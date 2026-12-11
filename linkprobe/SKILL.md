@@ -1,5 +1,5 @@
 ---
-name: git-link-probe
+name: link-probe
 description: probe
 ---
 # p
